@@ -1,0 +1,10 @@
+                        ===========================
+                            Welcome to the game
+                        ===========================
+
+        Your task is the deleted 1000 files. 
+        Every file you deleted you earn coins thats can be used the upgrade your self or buy tools
+        
+        [1] Back                    [2] Next
+
+        Choose an option:

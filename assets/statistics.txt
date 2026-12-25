@@ -1,0 +1,11 @@
+        ========================
+                STATISTICS
+        ========================
+
+        Amount: {amount}
+        Collected: {collect}
+        Money: {money}
+
+        [6] Back
+        
+        Choose an option:

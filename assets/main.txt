@@ -1,0 +1,11 @@
+        ========================
+            INCREMENTAL CLI
+        ========================
+
+        [1] Start Game
+        [2] Upgrades
+        [3] Statistics
+        [4] Settings
+        [5] Exit
+
+        Choose an option:

@@ -1,0 +1,9 @@
+                        ===========================
+                            Welcome to the game
+                        ===========================
+        Files: {files}                              Money: {money}
+        
+        
+        [1] Back                    [2] Delete              [3] Shop
+
+        Choose an option:
